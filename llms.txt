@@ -1,0 +1,19 @@
+# QuicksterAI
+
+> QuicksterAI is a portfolio of 100% free online tools by Rehman Flutter.
+
+Main URL: https://quicksterai.com/
+
+## Key pages and tools
+- [Home](https://quicksterai.com/): Overview of QuicksterAI live projects and free tools.
+- [QR Code Generator](https://qrgenerator.quicksterai.com/): Create QR codes online for free.
+- [CV HireRise](https://cvhirerise.quicksterai.com/): Free resume and job tools.
+- [BG Removers](https://bgremovers.quicksterai.com/): Remove image backgrounds online for free.
+- [UltraScale 4K](https://ultrascale4k.quicksterai.com/): Upscale videos to 4K online for free.
+- [Clip2Audio](https://clip2audio.quicksterai.com/): Convert video to audio online for free.
+- [Images Tool](https://imagestool.quicksterai.com/): Compress and optimize images online for free.
+- [PDF World Tool](https://pdfworldtool.quicksterai.com/): Free PDF and Word tools.
+- [Free Tools](https://freetools.quicksterai.com/): Collection of free online tools.
+
+## Pricing
+All tools listed above are 100% free to use.
